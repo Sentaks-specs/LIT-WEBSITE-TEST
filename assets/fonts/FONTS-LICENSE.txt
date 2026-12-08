@@ -1,0 +1,8 @@
+Fonts bundled with the LIT Registry website (Stage 9)
+
+Lora (Copyright 2011 The Lora Project Authors, Cyreal) - assets/fonts/Lora-var.woff2, Lora-italic-var.woff2
+DM Sans (Copyright 2014 The DM Sans Project Authors) - assets/fonts/DMSans-var.woff2
+
+Both families are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+The full licence text is in OFL-DMSans.txt (the OFL 1.1 text is the same for both families).
+The files are Latin-only WOFF2 subsets converted from the original TrueType fonts; no glyph outlines were changed.

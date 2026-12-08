@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<title id="t">Schematic site plan of the fictional LIT campus</title>
+<desc id="d">A simplified plan with four buildings (Computing, Business, Education, Hospitality), the Registrar's Office at the entrance, and Katipunan Avenue along the bottom.</desc>
+<rect width="640" height="400" fill="#F8F5EE"/>
+<rect x="0" y="352" width="640" height="48" fill="#14284B"/>
+<text x="20" y="382" font-size="14" font-weight="700" fill="#FFFDF9">Katipunan Avenue</text>
+<rect x="30" y="30" width="250" height="130" fill="#14284B"/><text x="46" y="62" font-size="18" font-weight="700" fill="#F8F5EE">College of Computing</text><text x="46" y="84" font-size="13" fill="#D3DAE7">BSIT, BSCS</text>
+<rect x="300" y="30" width="150" height="130" fill="#FFFDF9" stroke="#14284B" stroke-width="3"/><text x="314" y="62" font-size="16" font-weight="700" fill="#14284B">College of</text><text x="314" y="82" font-size="16" font-weight="700" fill="#14284B">Business</text><text x="314" y="104" font-size="13" fill="#586376">BSBA</text>
+<rect x="470" y="30" width="140" height="130" fill="#FFFDF9" stroke="#14284B" stroke-width="3"/><text x="484" y="62" font-size="16" font-weight="700" fill="#14284B">College of</text><text x="484" y="82" font-size="16" font-weight="700" fill="#14284B">Education</text><text x="484" y="104" font-size="13" fill="#586376">BSEd</text>
+<rect x="30" y="190" width="170" height="110" fill="#FFFDF9" stroke="#14284B" stroke-width="3"/><text x="44" y="222" font-size="16" font-weight="700" fill="#14284B">College of</text><text x="44" y="242" font-size="16" font-weight="700" fill="#14284B">Hospitality</text><text x="44" y="264" font-size="13" fill="#586376">BSHM</text>
+<rect x="300" y="236" width="176" height="64" fill="#B8975A"/><text x="314" y="264" font-size="16" font-weight="700" fill="#14284B">Registrar's Office</text><text x="314" y="284" font-size="13" fill="#14284B">Records and enrollment</text>
+<path d="M375 300 V352" stroke="#14284B" stroke-width="6"/><text x="388" y="334" font-size="12" fill="#14284B">Main entrance</text>
+<text x="620" y="190" font-size="11" fill="#586376" text-anchor="end">Schematic only, not to scale. Fictional campus.</text></svg>
