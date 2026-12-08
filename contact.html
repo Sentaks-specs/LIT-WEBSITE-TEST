@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | LIT Registry</title><meta name="description" content="Contact the Registrar's Office of the Luntian Institute of Technology (fictional).">
+<meta name="theme-color" content="#14284B">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="contact"><main>
+<header class="head"><div class="wrap"><p class="kicker">Registrar's Office</p><div class="head-g"><h1>Contact the Registrar</h1><p class="deck">Questions about records, enrollment or this system. The form below is a sample: it checks your entries but sends nothing.</p></div></div></header>
+<div class="wrap contact-g"><section class="letter"><h2 class="mini">Office details</h2><p class="side-p">Luntian Institute of Technology is a fictional institution.</p><div id="c-info"></div>
+<figure class="fig"><img src="assets/img/campus-plan.svg" alt="Schematic site plan: four college buildings, the Registrar's Office near the main entrance, Katipunan Avenue along the bottom" width="640" height="400"><figcaption>Where to find us. Schematic plan of the fictional campus, not to scale.</figcaption></figure></section>
+<section class="letter-form"><h2 class="mini">Send a message</h2><p class="side-p">All fields are required.</p>
+<div id="c-status"></div>
+<form id="contact" class="form" novalidate>
+<div><label for="c-name">Your name</label><input id="c-name" autocomplete="name"><p class="err" id="e-c-name"></p></div>
+<div><label for="c-email">Your e-mail</label><input id="c-email" type="email" autocomplete="email"><p class="err" id="e-c-email"></p></div>
+<div class="full"><label for="c-topic">Topic</label><select id="c-topic"><option value="">Choose a topic</option><option>Student record correction</option><option>Enrollment question</option><option>Request for certification</option><option>Website feedback</option></select><p class="err" id="e-c-topic"></p></div>
+<div class="full"><label for="c-msg">Message</label><textarea id="c-msg" rows="6"></textarea><p class="sub" id="c-count" aria-live="off">0 of 500 characters</p><p class="err" id="e-c-msg"></p></div>
+<div class="full"><button type="submit">Send message</button></div></form></section></div>
+</main>
+<script src="data/data.js"></script><script src="assets/app.js"></script></body></html>

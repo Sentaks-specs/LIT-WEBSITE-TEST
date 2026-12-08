@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register | LIT Registry</title><meta name="description" content="Register a new student at LIT.">
+<meta name="theme-color" content="#14284B">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="register"><main>
+<header class="head"><div class="wrap"><p class="kicker">Admissions desk</p><div class="head-g"><h1>Register a student</h1><p class="deck">Adds a student and a current-term enrollment. Entries stay in this browser and do not change the master dataset.</p></div></div></header>
+<div class="wrap reg-g"><aside class="reg-side"><p class="kicker">Next Student ID</p><p><strong id="r-id" role="status" aria-live="polite"></strong></p>
+<p class="side-p">The ID is assigned from the section you choose. Fields marked required must be filled in. Fictional data only.</p>
+<ol class="steps"><li>Name and personal details</li><li>Guardian</li><li>Program and enrollment this term</li></ol></aside>
+<div class="reg-form"><div id="msg"></div>
+<form id="reg" class="form" novalidate>
+<fieldset><legend>Name and personal details</legend></fieldset>
+<div><label for="r-last">Last name (required)</label><input id="r-last" autocomplete="off"><p class="err" id="e-r-last"></p></div>
+<div><label for="r-first">First name (required)</label><input id="r-first" autocomplete="off"><p class="err" id="e-r-first"></p></div>
+<div><label for="r-mid">Middle name</label><input id="r-mid" autocomplete="off"><p class="err"></p></div>
+<div><label for="r-sex">Sex (required)</label><select id="r-sex"><option value="">Choose</option><option>Female</option><option>Male</option></select><p class="err" id="e-r-sex"></p></div>
+<div><label for="r-birth">Birth date (required)</label><input id="r-birth" type="date"><p class="err" id="e-r-birth"></p></div>
+<div class="full"><label for="r-addr">Address (required)</label><input id="r-addr" autocomplete="off"><p class="err" id="e-r-addr"></p></div>
+<div><label for="r-mobile">Mobile number (required)</label><input id="r-mobile" placeholder="0917-555-1234" inputmode="tel"><p class="err" id="e-r-mobile"></p></div>
+<div><label for="r-email">E-mail (required)</label><input id="r-email" type="email" placeholder="name@students.lit.example"><p class="err" id="e-r-email"></p></div>
+<fieldset><legend>Guardian</legend></fieldset>
+<div><label for="r-guard">Guardian name (required)</label><input id="r-guard" autocomplete="off"><p class="err" id="e-r-guard"></p></div>
+<div><label for="r-gcontact">Guardian contact (required)</label><input id="r-gcontact" placeholder="0917-555-1234" inputmode="tel"><p class="err" id="e-r-gcontact"></p></div>
+<fieldset><legend>Program and enrollment this term</legend></fieldset>
+<div><label for="r-prog">Program (required)</label><select id="r-prog"><option value="">Choose a program</option></select><p class="err" id="e-r-prog"></p></div>
+<div><label for="r-sec">Section (required)</label><select id="r-sec"><option value="">Choose a section</option></select><p class="err" id="e-r-sec"></p></div>
+<div><label for="r-units">Units enrolled (required)</label><select id="r-units"><option value="">Choose</option><option>18</option><option>21</option><option>24</option></select><p class="err" id="e-r-units"></p></div>
+<div class="full"><button type="submit">Save student</button></div>
+</form></div></div>
+<section class="band tint" id="local"><div class="wrap"><header class="sh"><h2>Added in this browser</h2><p>Remove these to return to the original 36 students.</p></header><div id="local-list"></div></div></section>
+</main>
+<script src="data/data.js"></script><script src="assets/app.js"></script></body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | LIT Registry</title><meta name="description" content="Project information, data rules and limitations for LIT Registry.">
+<meta name="theme-color" content="#14284B">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="about"><main>
+<header class="head"><div class="wrap"><p class="kicker">Colophon</p><div class="head-g"><h1>About LIT Registry</h1><p class="deck">A student information system for the fictional Luntian Institute of Technology, built for the CC 111 Final Project.</p></div></div></header>
+<div class="wrap"><div class="toc" aria-label="On this page"><a href="#project">Project</a><a href="#status">Two kinds of status</a><a href="#term">Current term</a><a href="#limits">Assumptions and limits</a><a href="#campus">The campus</a></div>
+<article class="prose">
+<section id="project"><h2>Project</h2><p class="lead">CC 111 Final Project, Section 1A, Group 1.</p><ol class="roster"><li>Alcuizar, Koursceny R.</li><li>Ca&ntilde;a, Uriel S.</li><li>Getuaban, Jade S.</li><li>Razaga, Jorelys G.</li></ol>
+<p>Every page loads its records from one source of truth, <code>data/master_dataset.json</code>: 36 students, 5 programs, 10 sections, 2 terms and 50 enrollment records. Nothing on the site is typed in by hand.</p></section>
+<section id="status"><h2>Two kinds of status</h2><p class="lead">They answer different questions.</p><p><strong>Student status</strong> describes the person: Active, On Leave, Withdrawn or Graduated.</p>
+<p><strong>Enrollment status</strong> describes one student in one term: Enrolled, Dropped or Completed. A student with no record in the current term is shown as "Not enrolled".</p>
+<p>Active students have one Enrolled record this term. On Leave students have none. Withdrawn students have a Dropped record.</p></section>
+<section id="term"><h2>Current term and statistics</h2><p class="lead">Why no student appears twice.</p><p>The current term is the one term marked current in the data: AY 2026&ndash;2027, 1st Semester. The directory starts from the student list and attaches the current-term enrollment, so students with past records are never repeated.</p>
+<p>Enrollment counts use Enrolled records only. Average GWA uses current-term Enrolled students with a posted GWA. Recent updates sort students by their last-updated time.</p></section>
+<section id="limits" class="callout"><h2>Assumptions and limits</h2><p class="lead">Read before relying on a figure.</p><p>GWA uses a 1.00 (best) to 5.00 scale. The Dean's List cut-off of 1.75 is an assumed policy for this fictional institution, not an officially verified rule.</p>
+<p>System activity entries are sample data for demonstration. They were not produced by a running system.</p>
+<p>The site runs entirely in the browser. Students added through the Register page are saved only in that browser's local storage. They do not change the master dataset, are not shared with other people, and can be removed on the Register page. There is no login or server.</p></section>
+<section id="campus"><h2>The campus</h2><p class="lead">Fictional site plan.</p><figure class="fig"><img src="assets/img/campus-plan.svg" alt="Schematic site plan of the fictional LIT campus with four colleges and the Registrar's Office" width="640" height="400"><figcaption>Schematic only, not to scale. Each college maps to the programs in the registry.</figcaption></figure><p>Questions? <a href="contact.html">Contact the Registrar</a>.</p></section>
+</article></div>
+</main>
+<script src="data/data.js"></script><script src="assets/app.js"></script></body></html>

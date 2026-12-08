@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Students | LIT Registry</title><meta name="description" content="Searchable directory of LIT students, one row per student.">
+<meta name="theme-color" content="#14284B">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="students"><main>
+<header class="head"><div class="wrap"><p class="kicker">Directory</p><div class="head-g"><h1>Student directory</h1><p class="deck">One row per student. Program, section and GWA come from the current-term enrollment.</p></div></div></header>
+<div class="wrap"><div id="local-banner" style="padding-top:24px"></div><div class="dir">
+<aside class="dir-side"><h2 class="mini">Refine the list</h2>
+<form class="filters" role="search" onsubmit="return false" aria-label="Filter students">
+<div><label for="q">Search by name, ID, e-mail or section</label><input id="q" type="search" autocomplete="off"></div>
+<div><label for="f-prog">Program</label><select id="f-prog"><option value="">All</option></select></div>
+<div><label for="f-status">Student status</label><select id="f-status"><option value="">All</option><option>Active</option><option>On Leave</option><option>Withdrawn</option><option>Graduated</option></select></div>
+<div><label for="f-enr">This term</label><select id="f-enr"><option value="">All</option><option>Enrolled</option><option>Dropped</option><option>Not enrolled</option></select></div>
+<div><label for="f-year">Year level</label><select id="f-year"><option value="">All</option><option value="1">Year 1</option><option value="2">Year 2</option></select></div>
+<div><label for="f-sort">Sort by</label><select id="f-sort"><option value="name">Name</option><option value="id">Student ID</option><option value="gwa">GWA, best first</option><option value="updated">Recently updated</option></select></div>
+</form></aside>
+<section class="dir-main"><div class="bar-actions"><span id="count" role="status" aria-live="polite"></span><span><button type="button" class="ghost" id="reset">Clear filters</button> <button type="button" id="export">Download results as CSV</button></span></div>
+<div id="results"></div></section></div></div>
+</main>
+<script src="data/data.js"></script><script src="assets/app.js"></script></body></html>

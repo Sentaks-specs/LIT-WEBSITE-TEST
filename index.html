@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overview | LIT Registry</title><meta name="description" content="LIT Registry overview of student enrollment for the current term.">
+<meta name="theme-color" content="#14284B">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="home"><main>
+<section class="hero"><div class="wrap"><div class="hero-g">
+<div class="hero-t"><p class="kicker">Overview &middot; Office of the Registrar</p><h1 id="term-title">Current term</h1><p class="deck" id="term-sentence"></p>
+<p class="hero-links"><a class="btn" href="students.html">Open the student directory</a> <a class="btn ghost" href="programs.html">Browse programs</a></p></div>
+<aside aria-label="Key figures for the current term"><div id="kpis" class="kpis"></div></aside></div></div></section>
+<div id="local-banner" class="wrap"></div>
+<section class="band navy"><div class="wrap"><header class="sh"><h2>Every student, once</h2><p>Each tile is one student, grouped by program. Select a tile to open the record.</p></header><div id="units" class="units"></div>
+<ul class="legend"><li><span class="cell"></span>Enrolled</li><li><span class="cell dean"></span>Enrolled, Dean's List</li><li><span class="cell dropped"></span>Dropped this term</li><li><span class="cell away"></span>Not enrolled (on leave)</li></ul></div></section>
+<section class="band"><div class="wrap"><header class="sh"><h2>Enrollment by section</h2><p>Students with an Enrolled record in the current term. Year 1 in navy, Year 2 in gold.</p></header><div id="by-section" class="bars"></div></div></section>
+<section class="band tint"><div class="wrap duo">
+<div class="duo-a"><header class="sh"><h2>Average GWA by program</h2><p>Lower is better. The dot is the average; the line runs from lowest to highest GWA.</p></header><div id="gwa-chart"></div></div>
+<div class="duo-b"><header class="sh"><h2>Dean's List</h2><p>Current-term GWA of 1.75 or better.</p></header><div id="dean" class="tw honor"></div></div></div></section>
+<section class="band alt"><div class="wrap duo2">
+<div><header class="sh"><h2>Recent updates</h2><p>Records changed most recently.</p></header><div id="recent" class="tw"></div></div>
+<div><header class="sh"><h2>System activity</h2><p>Sample entries that show how changes would be logged.</p></header><div id="activity" class="tw"></div></div></div></section>
+<section class="band small"><div class="wrap"><header class="sh"><h2>Key figures</h2><p>Current term only. Definitions are on the About page.</p></header><table class="fig-t"><caption class="sr">Key figures</caption><tbody id="figures"></tbody></table></div></section>
+</main>
+<script src="data/data.js"></script><script src="assets/app.js"></script></body></html>
